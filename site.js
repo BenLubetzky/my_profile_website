@@ -9,6 +9,7 @@
   const EMAIL = "lubetzkyben@gmail.com";
 
   const PROJECTS = [
+    { id: "rotalivre", name: "Rota Livre", url: "work/rota-livre.html", cat: { en: "Full stack · 1st place SciTeCh '26", pt: "Full stack · 1.º lugar SciTeCh '26" }, kw: "hackathon scitech award winner accessible routes porto mqtt coreflux valhalla maps wheelchair acessibilidade rotas" },
     { id: "bookmatch", name: "BookMatch", url: "work/bookmatch.html", cat: { en: "Full stack · Recommendations", pt: "Full stack · Recomendações" }, kw: "books swipe pgvector nextjs fastapi postgresql recommendations livros" },
     { id: "ledgerdrop", name: "LedgerDrop", url: "work/ledgerdrop.html", cat: { en: "Full stack · AI", pt: "Full stack · IA" }, kw: "invoices pdf extraction review openai docker render faturas" },
     { id: "support", name: "Customer Support Agent", namePt: "Agente de apoio ao cliente", url: "work/support-agent.html", cat: { en: "Backend · AI", pt: "Backend · IA" }, kw: "chat orders refunds rag chromadb tools agent apoio cliente" },
@@ -310,6 +311,15 @@
   });
   const isMac = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
   document.querySelectorAll(".kbd[data-mod]").forEach((k) => (k.textContent = isMac ? "⌘K" : "Ctrl K"));
+
+  // Muted preview videos on project cards play only while on screen.
+  const previews = document.querySelectorAll(".feature video[muted]");
+  if (previews.length && "IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const vio = new IntersectionObserver((entries) => entries.forEach((e) => {
+      if (e.isIntersecting) e.target.play().catch(() => {}); else e.target.pause();
+    }), { threshold: 0.4 });
+    previews.forEach((v) => vio.observe(v));
+  }
 
   document.addEventListener("langchange", typeRole);
   applyLang(lang);

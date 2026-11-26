@@ -425,3 +425,23 @@ mark { background: none; color: var(--accent-2); }
   .palette { padding-top: 70px; }
   .palette-foot { display: none; }
 }
+
+/* ---------- Awards (Rota Livre · SciTeCh '26) ---------- */
+:root { --gold: #f5c451; --gold-soft: rgba(245, 196, 81, 0.12); --gold-line: rgba(245, 196, 81, 0.35); }
+.award {
+  display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 12px; letter-spacing: 0.02em;
+  color: var(--gold); padding: 5px 11px; border-radius: 999px; border: 1px solid var(--gold-line); background: var(--gold-soft);
+}
+.award svg { width: 14px; height: 14px; flex: none; }
+.hero-award { margin-top: 30px; transition: border-color 150ms ease, background 150ms ease; max-width: 100%; }
+.hero-award span { white-space: normal; }
+.hero-award:hover { border-color: var(--gold); background: rgba(245, 196, 81, 0.2); }
+.feature.winner { border-color: var(--gold-line); }
+.feature.winner:hover { border-color: var(--gold); }
+.feature.winner .shot-wrap { background: radial-gradient(80% 70% at 30% 20%, rgba(245, 196, 81, 0.12), transparent 70%); }
+.feature .award { margin-bottom: 14px; }
+.browser video { display: block; width: 100%; height: auto; background: #000; }
+.feature .browser video { aspect-ratio: 16 / 10; object-fit: cover; }
+.case-hero .award { margin-bottom: 18px; }
+.callout { border: 1px solid var(--gold-line); background: var(--gold-soft); border-radius: var(--radius); padding: 18px 20px; color: var(--soft); text-wrap: pretty; }
+.callout b { color: var(--gold); font-weight: 500; }

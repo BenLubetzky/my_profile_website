@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-pt="Rota Livre — Ben Lubetzky">Rota Livre — Ben Lubetzky</title>
+<meta name="description" content="Rota Livre: accessible walking routes in Porto with live barrier reports over MQTT. 1st place at the SciTeCh '26 hackathon (Coreflux challenge).">
+<meta name="theme-color" content="#050914">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body data-base="../">
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="bar">
+    <a class="pill brand brand-pill" href="../index.html" aria-label="Ben Lubetzky, home"><span class="brand-mark">BL</span><span class="brand-name">Ben Lubetzky</span></a>
+    <nav class="pill nav" aria-label="Main" data-pt-aria-label="Principal">
+      <a href="../index.html#work" class="active" data-pt="Projetos">Work</a>
+      <a href="../index.html#stack">Stack</a>
+      <a href="../index.html#about" data-pt="Sobre mim">About</a>
+      <a href="../contact.html" data-pt="Contacto">Contact</a>
+    </nav>
+    <div class="pill tools">
+      <button class="icon-btn" type="button" data-search aria-label="Search" data-pt-aria-label="Pesquisar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span class="kbd" data-mod>Ctrl K</span>
+      </button>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="pt" aria-pressed="false">PT</button>
+      </div>
+      <button class="icon-btn menu-btn" type="button" aria-label="Menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+      </button>
+    </div>
+    <a class="pill cta-pill" href="../contact.html"><span data-pt="Fala comigo">Talk to me</span></a>
+  </div>
+</header>
+
+<div class="drawer" aria-label="Menu">
+  <button class="icon-btn close" type="button" aria-label="Close menu" data-pt-aria-label="Fechar menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <nav>
+    <a href="../index.html#work" data-pt="Projetos">Work</a>
+    <a href="../index.html#stack">Stack</a>
+    <a href="../index.html#about" data-pt="Sobre mim">About</a>
+    <a href="../contact.html" data-pt="Contacto">Contact</a>
+    <a href="../uploads/resume.pdf" target="_blank" rel="noopener" data-pt="Currículo ↗">Résumé ↗</a>
+  </nav>
+</div>
+
+<main data-shape="chip">
+  <section class="case-hero">
+    <div class="wrap">
+      <a class="back" href="../index.html#work" data-reveal>← <span data-pt="Todos os projetos">All work</span></a>
+      <div data-reveal><span class="award"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4Z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg><span data-pt="1.º lugar · Hackathon SciTeCh '26">1st place · SciTeCh '26 Hackathon</span></span></div>
+      <div class="eyebrow" data-reveal><span class="idx">01</span> <span data-pt="Full stack · Tempo real · Mapas">Full stack · Real time · Maps</span></div>
+      <h1 data-reveal="2">Rota Livre</h1>
+      <p data-reveal="3" class="lede" data-pt="Rotas a pé acessíveis no Porto. A app planeia caminhos dentro dos limites de cada pessoa (inclinação, degraus, piso) e contorna barreiras reportadas ao vivo por qualquer pessoa ou registadas pela Câmara do Porto. Ganhámos o 1.º lugar no SciTeCh '26, organizado pelo BEST Porto na FCUP.">Accessible walking routes in Porto. The app plans paths within each person's limits (slope, steps, surface) and goes around barriers that anyone reports live or that the Câmara do Porto has on record. We won 1st place at SciTeCh '26, run by BEST Porto at FCUP.</p>
+      <dl class="facts" data-reveal="3">
+        <div><dt data-pt="Função">Role</dt><dd><span data-pt="Programador full stack">Full stack developer</span></dd></div>
+        <div><dt data-pt="Equipa">Team</dt><dd><span data-pt="O(1/n) · equipa de 4">O(1/n) · team of 4</span></dd></div>
+        <div><dt data-pt="Resultado">Result</dt><dd><span data-pt="1.º lugar · desafio Coreflux">1st place · Coreflux challenge</span></dd></div>
+        <div><dt data-pt="Links">Links</dt><dd><a href="https://github.com/mmroch4/scitech-2026" target="_blank" rel="noopener"><span data-pt="Código ↗">Code ↗</span></a></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <figure class="case-figure" data-reveal="2">
+      <div class="browser"><div class="chrome"><i></i><i></i><i></i><span>rota livre · demo</span></div><video src="../assets/video/rota-livre-demo.mp4#t=3" controls playsinline preload="metadata" aria-label="Rota Livre demo video" data-pt-aria-label="Vídeo de demonstração da Rota Livre"></video></div>
+      <figcaption data-pt="Demonstração da Rota Livre: escolher um perfil de mobilidade, planear uma rota no Porto e ver o percurso mudar quando aparece uma barreira.">The Rota Livre demo: pick a mobility profile, plan a route in Porto and watch the route change when a barrier appears.</figcaption>
+    </figure>
+
+    <div class="case-body">
+      <section class="case-section" data-reveal>
+        <h2><span class="idx">01</span><span data-pt="Visão geral">Overview</span></h2>
+        <ul class="points">
+          <li data-pt="Pessoas com mobilidade reduzida precisam de rotas que respeitem os seus limites e que reajam ao que está no caminho nesse dia: obras, um carro no passeio, um elevador avariado. O centro histórico do Porto é íngreme, com escadas e calçada.">People with reduced mobility need routes that respect their limits and react to what's in the way on the day: road works, a car on the pavement, a broken lift. Porto's historic centre is steep, with steps and cobbled streets.</li>
+          <li data-pt="Escolhes como te deslocas, de cadeira de rodas a sem dificuldades, e a app planeia uma rota dentro desses limites e guia-te por ela.">You pick how you get around, from wheelchair to no difficulties, and the app plans a route within those limits and guides you along it.</li>
+          <li data-pt="Qualquer pessoa reporta uma barreira em poucos toques: chega a todos os mapas abertos de imediato e as rotas passam a contorná-la. As obras registadas pela Câmara entram automaticamente como barreiras.">Anyone can report a barrier in a few taps: it reaches every open map at once and routes go around it. The Câmara's registered road works come in as barriers automatically.</li>
+        </ul>
+      </section>
+      <section class="case-section" data-reveal>
+        <h2><span class="idx">02</span><span data-pt="O que construí">What I built</span></h2>
+        <ul class="points">
+          <li data-pt="A app web (HTML e JavaScript, sem build): ecrãs de perfil, planeamento, rota e guia, e o reporte de barreiras em três passos.">The web app (plain HTML and JavaScript, no build step): profile, planning, route and guidance screens, and the three-step barrier report.</li>
+          <li data-pt="A lógica no broker Coreflux, em LoT: importação das obras da Câmara, respostas «Já não está», painel de operações em tempo real, alertas no Telegram e registo em Supabase.">The Coreflux broker logic, in LoT: importing the Câmara's road works, "it's gone" answers, a live operator panel, Telegram alerts and a Supabase record.</li>
+          <li data-pt="O encaminhamento com Valhalla, com uma correção ao custo pedonal para que o limite de inclinação se aplique a subir e a descer.">Routing on Valhalla, with a fix to the pedestrian costing so the slope cap applies uphill and downhill.</li>
+          <li data-pt="A publicação e a demo: a página no Cloudflare Workers, ligada ao Valhalla e ao broker por túneis, e a demo ao vivo do pitch.">Deployment and the demo: the page on Cloudflare Workers, connected to Valhalla and the broker through tunnels, and the live pitch demo.</li>
+        </ul>
+      </section>
+      <section class="case-section" data-reveal>
+        <h2><span class="idx">03</span><span data-pt="Resultados">Results</span></h2>
+        <ul class="points">
+          <li data-pt="Um reporte feito num browser aparece noutro sem recarregar, e a rota contorna-o.">A report made in one browser shows up in another without a reload, and the route goes around it.</li>
+          <li data-pt="São Bento → Batalha com limite de 6 %: 1,302 km sem obras, 2,164 km com as 24 obras da Câmara perto do percurso.">São Bento → Batalha at a 6 % slope limit: 1.302 km without road works, 2.164 km with the Câmara's 24 works near the route.</li>
+          <li data-pt="Depois de reiniciar o broker, todos os reportes, respostas e contagens voltaram.">After a broker restart, every report, answer and count came back.</li>
+        </ul>
+      </section>
+      <section class="case-section" data-reveal>
+        <h2><span class="idx">04</span><span data-pt="O hackathon">The hackathon</span></h2>
+        <p class="callout" data-pt="Construído em 6 horas, a 24 de outubro de 2026, pela equipa <b>O(1/n)</b> (Miguel, Victor, Ben e Pedro) no SciTeCh '26 (Science and Technology Challenge), organizado pelo BEST Porto na FCUP, e avaliado num pitch de 5 minutos com demo ao vivo. Ficámos em <b>1.º lugar</b> no desafio Coreflux, e a Rota Livre segue para a fase seguinte da competição, com mentoria da Coreflux, a disputar um lugar na <b>Hannover Messe</b>.">Built in 6 hours on 24 October 2026 by team <b>O(1/n)</b> (Miguel, Victor, Ben and Pedro) at SciTeCh '26 (Science and Technology Challenge), run by BEST Porto at FCUP, and judged on a 5-minute pitch with a live demo. We took <b>1st place</b> in the Coreflux challenge, and Rota Livre goes on to the next stage of the competition, mentored by Coreflux, competing for a place at <b>Hannover Messe</b>.</p>
+      </section>
+      <section class="case-section" data-reveal>
+        <h2><span class="idx">05</span>Stack</h2>
+        <ul class="chips"><li class="chip">JavaScript</li><li class="chip">MQTT</li><li class="chip">Coreflux</li><li class="chip">LoT</li><li class="chip">Python</li><li class="chip">Valhalla</li><li class="chip">OpenStreetMap</li><li class="chip">PostgreSQL</li><li class="chip">Supabase</li><li class="chip">Docker</li><li class="chip">Cloudflare Workers</li></ul>
+      </section>
+    </div>
+
+    <nav class="next" aria-label="Next project" data-pt-aria-label="Próximo projeto">
+      <a class="back" href="../index.html#work">← <span data-pt="Todos os projetos">All work</span></a>
+      <div><span class="label" data-pt="Próximo projeto">Next project</span><a class="title" href="bookmatch.html">BookMatch →</a></div>
+    </nav>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Ben Lubetzky · Porto</span>
+    <nav aria-label="Footer" data-pt-aria-label="Rodapé">
+      <a href="https://github.com/BenLubetzky" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/ben-lubetzky" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="../contact.html" data-pt="Contacto">Contact</a>
+    </nav>
+    <a href="mailto:lubetzkyben@gmail.com">lubetzkyben@gmail.com</a>
+  </div>
+</footer>
+
+<script src="../site.js"></script>
+<script src="../bg.js"></script>
+</body>
+</html>
