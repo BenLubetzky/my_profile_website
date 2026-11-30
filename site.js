@@ -10,6 +10,7 @@
 
   const PROJECTS = [
     { id: "rotalivre", name: "Rota Livre", url: "work/rota-livre.html", cat: { en: "Full stack · 1st place SciTeCh '26", pt: "Full stack · 1.º lugar SciTeCh '26" }, kw: "hackathon scitech award winner accessible routes porto mqtt coreflux valhalla maps wheelchair acessibilidade rotas" },
+    { id: "preamar", name: "Preamar", url: "work/preamar.html", cat: { en: "Full stack · Productivity", pt: "Full stack · Produtividade" }, kw: "tasks free time timer todo recommendation templates repeat supabase nextjs fastapi tarefas tempo livre" },
     { id: "bookmatch", name: "BookMatch", url: "work/bookmatch.html", cat: { en: "Full stack · Recommendations", pt: "Full stack · Recomendações" }, kw: "books swipe pgvector nextjs fastapi postgresql recommendations livros" },
     { id: "ledgerdrop", name: "LedgerDrop", url: "work/ledgerdrop.html", cat: { en: "Full stack · AI", pt: "Full stack · IA" }, kw: "invoices pdf extraction review openai docker render faturas" },
     { id: "support", name: "Customer Support Agent", namePt: "Agente de apoio ao cliente", url: "work/support-agent.html", cat: { en: "Backend · AI", pt: "Backend · IA" }, kw: "chat orders refunds rag chromadb tools agent apoio cliente" },
